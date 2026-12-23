@@ -60,6 +60,8 @@ Power BI dashboard.
 | Categories | 3 |
 | Subcategories | 17 |
 
+The original dataset, processed dataset, Excel workbook and Power BI project file are not distributed in this repository. The dashboard preview, SQL scripts and analytical documentation are provided for portfolio demonstration.
+
 **Dataset Source:**
 
 [Kaggle - Sample Superstore Dataset](https://www.kaggle.com/datasets/vivek468/superstore-dataset-final)
