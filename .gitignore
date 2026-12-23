@@ -1,0 +1,38 @@
+﻿# Windows temporary files
+Thumbs.db
+Desktop.ini
+
+# Excel temporary files
+~$*
+*.tmp
+
+# VS Code settings
+.vscode/
+
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Credentials and sensitive files
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Logs and backups
+*.log
+*.bak
+
+# Power BI temporary files
+*.lock
+*.pbit.tmp
+
+# Dataset files pending redistribution review
+data/raw/
+data/processed/
+*.pbix
+*.xlsx
